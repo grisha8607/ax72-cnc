@@ -1,0 +1,10 @@
+{
+  "tool_radius_mm": 6,
+  "stock_xy_mm": 0.4,
+  "step_mm": 5,
+  "loops": 10,
+  "area_mm2": 17175.70387365537,
+  "uncovered_mm2": 0.001872697008208435,
+  "outside_nominal_mm2": 0.0,
+  "perimeter_sum_mm": 3063.6202360647026
+}

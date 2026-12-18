@@ -1,0 +1,11 @@
+id,function,mm3,color
+R1L,bearing envelope,6911.504,#556575
+R1U,bearing envelope,6911.504,#556575
+G1,integral gear shaft reference,40938.12,#da8c39
+R2L,bearing envelope,12855.397,#556575
+R2U,bearing envelope,12855.397,#556575
+G2,integral gear shaft reference,153631.0,#418d97
+H01,CNC housing,949484.56,#abbac5
+H02,CNC cover,512012.931,#91a7b5
+P1,alignment pin envelope,565.487,#bdad85
+P2,alignment pin envelope,565.487,#bdad85

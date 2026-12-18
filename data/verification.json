@@ -1,0 +1,8 @@
+{
+  "solids": 10,
+  "pairs": 45,
+  "step_volume_error_mm3": 2.561137080192566e-09,
+  "samples": 121,
+  "max_profile_overlap_mm2": 0.0,
+  "minimum_profile_gap_mm": 0.07540320246855452
+}

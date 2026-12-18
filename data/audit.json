@@ -1,0 +1,13 @@
+{
+  "axis_diameter_and_end_plane_matches": 52,
+  "dxf_entities": {
+    "cad/H01_Z12.dxf": 10,
+    "cad/H01_Z2.dxf": 10,
+    "cad/H01_Z32.dxf": 44,
+    "cad/H01_Z47.dxf": 46,
+    "cad/H02_Z50.dxf": 24,
+    "cad/H02_Z58.5.dxf": 22,
+    "cad/H02_Z64.dxf": 54,
+    "data/XY-study.dxf": 10
+  }
+}

@@ -1,0 +1,8 @@
+part,feature,X,Y,Z_entry,width,length_Y,corner_R,depth
+H01,cavity,0,0,48,160,110,16,32
+H01,groove_outer,0,0,48,174,124,23,2
+H01,groove_inner_island,0,0,48,168,118,20,2
+H02,relief,-42,-40,66,74,22,9,4
+H02,relief,-42,40,66,74,22,9,4
+H02,relief,42,-40,66,74,22,9,4
+H02,relief,42,40,66,74,22,9,4

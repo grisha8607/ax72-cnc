@@ -37,3 +37,8 @@ python makeview.py
 ```
 
 See THREE-LICENSE.txt for the bundled viewer dependency.
+
+---
+
+**Grigor Apinyan** · Available for remote work and freelance projects  
+[apinyangrigor@gmail.com](mailto:apinyangrigor@gmail.com) · [LinkedIn](https://www.linkedin.com/in/grigor-apinyan-967949444/)
